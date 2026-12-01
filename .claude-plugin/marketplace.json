@@ -3,13 +3,13 @@
   "owner": {
     "name": "hooking001"
   },
-  "description": "hooking001's public skills for Claude Code and Codex",
+  "description": "hooking001의 Claude Code·Codex용 공개 skill 모음",
   "plugins": [
     {
       "name": "arm-style-trm-typst",
       "source": "./plugins/arm-style-trm-typst",
-      "description": "ARM-style bilingual Typst manuals with editable projects and final PDFs under doc/.",
-      "version": "0.4.0",
+      "description": "ARM 형식의 한영 Typst 기술 매뉴얼. 편집 가능한 프로젝트와 최종 PDF를 doc/ 아래에 둔다.",
+      "version": "0.4.1",
       "author": {
         "name": "hooking001"
       },
@@ -17,7 +17,7 @@
       "category": "Productivity",
       "interface": {
         "displayName": "ARM Style Manual",
-        "shortDescription": "ARM-style Typst technical manual instructions",
+        "shortDescription": "ARM 형식 Typst 기술 매뉴얼 작성 지침",
         "defaultPrompt": [
           "Use arm-style-manual to write or update this technical manual."
         ]
@@ -26,8 +26,8 @@
     {
       "name": "synthesis",
       "source": "./plugins/synthesis",
-      "description": "Portable Linux/macOS RTL projects, Icarus simulation, and Yosys standard-cell synthesis with ASAP7 (default), Nangate45 on request, or custom Liberty libraries.",
-      "version": "0.3.0",
+      "description": "Linux/macOS에서 옮겨 쓸 수 있는 RTL 프로젝트, Icarus 시뮬레이션, Yosys 표준 셀 합성. 기본 ASAP7, 요청 시 Nangate45 또는 사용자 Liberty 라이브러리.",
+      "version": "0.3.1",
       "author": {
         "name": "hooking001"
       },
@@ -35,7 +35,7 @@
       "category": "Development",
       "interface": {
         "displayName": "RTL Synthesis",
-        "shortDescription": "RTL simulation and ASAP7/Nangate45 Liberty synthesis",
+        "shortDescription": "RTL 시뮬레이션과 ASAP7/Nangate45/Liberty 합성",
         "defaultPrompt": [
           "Use synthesis to verify and synthesize this RTL with ASAP7."
         ]
